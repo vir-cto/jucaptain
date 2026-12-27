@@ -1,0 +1,52 @@
+{
+  "name": "JuCaptain",
+  "displayName": "JuCaptain",
+  "version": "1.0.0",
+  "description": "JuCaptain captain and partner application for the JUONE ecosystem.",
+  "appId": "com.juone.captain",
+  "orientation": "portrait",
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "capabilities": {
+    "firebaseAuthentication": true,
+    "firestore": true,
+    "firebaseCloudMessaging": true,
+    "firebaseStorage": true,
+    "cloudFunctions": true,
+    "razorpay": true,
+    "googleMaps": true,
+    "backgroundLocation": true
+  },
+  "location": {
+    "enabled": true,
+    "backgroundLocationRequired": true,
+    "heartbeatIntervalMs": 10000,
+    "accuracyRequired": true
+  },
+  "services": [
+    "JURIDE",
+    "JURENTALS",
+    "JULOGISTICS",
+    "JUPARCEL",
+    "JUPACKERS_MOVERS"
+  ],
+  "environment": {
+    "development": "development",
+    "staging": "staging",
+    "production": "production"
+  },
+  "firebase": {
+    "authentication": true,
+    "firestore": true,
+    "storage": true,
+    "messaging": true,
+    "functions": true
+  },
+  "integrations": {
+    "googleMaps": true,
+    "razorpay": true
+  }
+}

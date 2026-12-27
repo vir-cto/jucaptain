@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">JuCaptain</string>
+    <string name="title_activity_main">JuCaptain</string>
+    <string name="package_name">com.juone.captain</string>
+    <string name="custom_url_scheme">com.juone.captain</string>
+</resources>

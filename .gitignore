@@ -1,0 +1,167 @@
+# ==========================================
+# JuCaptain - Git Ignore
+# JUONE ECOSYSTEM
+# ==========================================
+
+# -------------------------------
+# Dependencies
+# -------------------------------
+node_modules/
+.pnp/
+.pnp.js
+
+# -------------------------------
+# Next.js
+# -------------------------------
+.next/
+out/
+dist/
+build/
+
+# -------------------------------
+# TypeScript
+# -------------------------------
+*.tsbuildinfo
+
+# -------------------------------
+# Testing / Coverage
+# -------------------------------
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+
+# -------------------------------
+# Environment files
+# -------------------------------
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Keep the template
+!.env.example
+
+# -------------------------------
+# Firebase
+# -------------------------------
+.firebase/
+firebase-debug.log
+firestore-debug.log
+firestore-debug.*.log
+ui-debug.log
+
+# Firebase Emulator data
+.emulator/
+firebase-export-*/
+
+# -------------------------------
+# Logs
+# -------------------------------
+*.log
+logs/
+
+# -------------------------------
+# Runtime files
+# -------------------------------
+*.pid
+*.pid.lock
+*.seed
+*.pid
+
+# -------------------------------
+# OS generated files
+# -------------------------------
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# -------------------------------
+# IDE / Editors
+# -------------------------------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+.idea/
+*.iml
+
+# -------------------------------
+# Temporary files
+# -------------------------------
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# -------------------------------
+# Cache
+# -------------------------------
+.cache/
+.parcel-cache/
+.turbo/
+.eslintcache
+
+# -------------------------------
+# Vercel
+# -------------------------------
+.vercel/
+
+# -------------------------------
+# Capacitor
+# -------------------------------
+android/.gradle/
+android/build/
+android/app/build/
+android/.idea/
+android/local.properties
+
+ios/App/Pods/
+ios/App/build/
+ios/App/DerivedData/
+
+# -------------------------------
+# Generated assets
+# -------------------------------
+public/generated/
+public/.generated/
+
+# -------------------------------
+# Private certificates / keys
+# -------------------------------
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+
+# Firebase / service account credentials
+service-account*.json
+firebase-adminsdk*.json
+
+# -------------------------------
+# Local development files
+# -------------------------------
+.local/
+.local-data/
+tmp/
+temp/
+
+# -------------------------------
+# Backup files
+# -------------------------------
+*.bak
+*.backup
+*.old
+# Local AI assistant files
+.agents/
+.claude/
+
+# Generated source-code dump
+plain.txt
